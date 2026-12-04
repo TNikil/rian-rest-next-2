@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 
 const Photos = () => {
-  const galleryImages = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12];
+  const galleryImages = Array.from({ length: 18 }, (_, index) => index + 1);
   const [selectedImage, setSelectedImage] = useState<string>("/images/1.jpg");
 
   return (
